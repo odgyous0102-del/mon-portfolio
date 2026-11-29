@@ -270,7 +270,7 @@ function Hero({ theme, lightMode }) {
               }}>
                 {!imageError ? (
                   <img
-                    src="/youssouf.jpeg"
+                    src={`${import.meta.env.BASE_URL}youssouf.jpeg`}
                     alt="Youssouf"
                     onError={() => setImageError(true)}
                     style={{
